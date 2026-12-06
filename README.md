@@ -14,7 +14,9 @@ git clone https://github.com/runlevel-4/OpenVPN-RiseupVPN
 cd OpenVPN-RiseupVPN
 chmod +x copy-orvpn-files.sh
 sudo bash copy-orvpn-files.sh
+cp orvpn-files/orvpn.desktop ~/Desktop
 ```
+Then just launch the desktop launcher and it will start the VPN connection in the terminal.
 
 The script checks for sudo privileges and OpenVPN and jq before attempting to configure and start the VPN connection.
 
